@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import 'app_palette.dart';
 
@@ -16,28 +15,28 @@ abstract final class AppTheme {
       scaffoldBackgroundColor: AppPalette.background,
     );
 
-    final textTheme = GoogleFonts.nunitoTextTheme(baseTheme.textTheme).copyWith(
-      displaySmall: GoogleFonts.nunito(
+    final textTheme = baseTheme.textTheme.copyWith(
+      displaySmall: baseTheme.textTheme.displaySmall?.copyWith(
         fontWeight: FontWeight.w800,
         color: AppPalette.ink,
       ),
-      headlineSmall: GoogleFonts.nunito(
+      headlineSmall: baseTheme.textTheme.headlineSmall?.copyWith(
         fontWeight: FontWeight.w800,
         color: AppPalette.ink,
       ),
-      titleLarge: GoogleFonts.nunito(
+      titleLarge: baseTheme.textTheme.titleLarge?.copyWith(
         fontWeight: FontWeight.w800,
         color: AppPalette.ink,
       ),
-      titleMedium: GoogleFonts.nunito(
+      titleMedium: baseTheme.textTheme.titleMedium?.copyWith(
         fontWeight: FontWeight.w700,
         color: AppPalette.ink,
       ),
-      bodyLarge: GoogleFonts.nunito(
+      bodyLarge: baseTheme.textTheme.bodyLarge?.copyWith(
         fontWeight: FontWeight.w600,
         color: AppPalette.ink,
       ),
-      bodyMedium: GoogleFonts.nunito(
+      bodyMedium: baseTheme.textTheme.bodyMedium?.copyWith(
         fontWeight: FontWeight.w600,
         color: AppPalette.ink.withValues(alpha: 0.9),
       ),

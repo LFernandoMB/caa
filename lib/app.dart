@@ -46,7 +46,7 @@ class CaaApp extends StatelessWidget {
         ),
       ],
       child: MaterialApp(
-        title: 'CAA App',
+        title: 'CAA',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme(),
         routes: {

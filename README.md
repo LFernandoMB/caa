@@ -8,7 +8,6 @@ Aplicativo Flutter para Comunicacao Aumentativa e Alternativa, com foco em acess
 - Gerenciamento de estado com `Provider`
 - Persistencia local com `sqflite`
 - Selecao de imagens com `image_picker`
-- Tipografia com `google_fonts`
 
 ## Decisao de arquitetura
 

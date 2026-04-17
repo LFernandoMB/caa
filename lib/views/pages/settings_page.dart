@@ -25,7 +25,7 @@ class SettingsPage extends StatelessWidget {
                   ? EmptyStateView(
                       title: 'Nenhuma categoria criada',
                       message:
-                          'Crie sua primeira categoria para montar os cards de comunicacao.',
+                          'Crie sua primeira categoria para montar os cards de comunicação.',
                       icon: Icons.settings_suggest_outlined,
                       action: FilledButton.icon(
                         onPressed: () => _openCategorySheet(context),

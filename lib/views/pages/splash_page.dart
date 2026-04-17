@@ -77,14 +77,14 @@ class _SplashPageState extends State<SplashPage>
                     ),
                     const SizedBox(height: 24),
                     Text(
-                      'CAA App',
+                      'CAA',
                       style: theme.textTheme.displaySmall,
                     ),
                     const SizedBox(height: 8),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 32),
                       child: Text(
-                        'Comunicacao Aumentativa e Alternativa com foco em acessibilidade.',
+                        'Comunicação Aumentativa e Alternativa com foco em acessibilidade.',
                         style: theme.textTheme.bodyLarge,
                         textAlign: TextAlign.center,
                       ),

@@ -73,7 +73,7 @@ class HomePage extends StatelessWidget {
                                         ),
                                         const SizedBox(height: 6),
                                         Text(
-                                          'Escolha uma categoria para iniciar a comunicacao por cards.',
+                                          'Escolha uma categoria para iniciar a comunicação por cards.',
                                           style:
                                               Theme.of(context).textTheme.bodyLarge,
                                         ),

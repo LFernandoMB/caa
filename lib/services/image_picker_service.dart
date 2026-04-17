@@ -1,8 +1,4 @@
-import 'dart:io';
-
 import 'package:image_picker/image_picker.dart';
-import 'package:path/path.dart' as p;
-import 'package:path_provider/path_provider.dart';
 
 enum StoredImageFolder { categories, cards }
 
@@ -22,24 +18,9 @@ class ImagePickerService {
       return null;
     }
 
-    final baseDirectory = await getApplicationDocumentsDirectory();
-    final targetDirectory = Directory(
-      p.join(baseDirectory.path, 'caa_media', folder.name),
-    );
-
-    if (!await targetDirectory.exists()) {
-      await targetDirectory.create(recursive: true);
-    }
-
-    final extension = p.extension(image.path).isEmpty
-        ? '.jpg'
-        : p.extension(image.path);
-    final fileName =
-        '${DateTime.now().microsecondsSinceEpoch}_${folder.name}$extension';
-    final persistedFile = await File(image.path).copy(
-      p.join(targetDirectory.path, fileName),
-    );
-
-    return persistedFile.path;
+    // Mantemos o caminho retornado pelo seletor para evitar dependencias
+    // nativas extras no Android. Isso simplifica o build e continua
+    // permitindo persistir a referencia da imagem escolhida.
+    return image.path;
   }
 }
